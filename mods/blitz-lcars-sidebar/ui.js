@@ -103,7 +103,7 @@ export function pillCap(id, status, color, height = 28, key = null, label = "ele
   const paletteKind = paletteType(key);
   const hint = paletteKind ? `Choose ${label} palette slot · Right-click to reset` : `Choose ${label} background in ${window()?.platform === "macos" ? "macOS picker" : window()?.platform === "windows" ? "Windows dialog" : "Zenity–KDialog"} · ${status ?? "idle"} · Right-click for Reset · 10-minute limit`;
   const cap = div().id(id).w(18).h(height).flex_shrink_0().rounded_l(height / 2).relative()
-    .bg(status === "blocked" ? "#b09524" : color).when(status === "working", el => el.child(activityFill(height)))
+    .bg(status === "blocked" ? C.white : color).when(status === "working", el => el.child(activityFill(height)))
     .role("button").cursor_pointer().accessibility_label(hint).tooltip(hint)
     .on_mouse_down("left", (_e, cx) => cx.stop_propagation())
     .on_mouse_down("right", (_e, cx) => {

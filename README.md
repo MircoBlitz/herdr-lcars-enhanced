@@ -8,6 +8,36 @@ LLM readers can use the [compact counterpart](docs/llm/README.md). The [document
 
 Privacy-reviewed Spaces screenshot with fictional display labels and paths; live agents/statuses and the mirrored Docker terminal are real. See also the [Agents screenshot](docs/screenshots/agents.png). Both are full-window 4112 × 2580 PNGs. The [Palette image](docs/screenshots/palette.png) composites a real native English palette capture onto the existing anonymized Spaces screenshot; it is not a single full-window capture. No real records, IDs, state or actions were changed for the screenshots, and no screenshot/demo mode ships. `layouts/blitz-lcars.svg` remains the native layout-picker illustration.
 
+## What makes it Enhanced?
+
+The additions help you find work across machines, keep terminal context visible and follow agent activity without leaving the workspace.
+
+![Annotated LCARS Enhanced feature overview](docs/screenshots/enhanced-features.png)
+
+Explanatory overlay/composite on the anonymized Spaces screenshot, with a grey veil, highlighted native UI, English captions and arrows. The palette inset comes from the existing real native palette capture. This is not an untouched live screenshot or an animated PNG; any status examples are illustrative, not evidence that a blocked state was observed.
+
+1. **Organize across machines.** Machines, groups and linked worktrees form a hierarchy you can fold and unfold to keep related work together.
+2. **Keep terminal context visible.** Each pane shows its current directory and, when known, its Git branch.
+3. **Follow agent activity.** Pane WORKING and WAITING show approximate observed totals, not exact runtime measurements. They reset on app/mod reload. Working caps use a rainbow; needs-attention caps pulse white across panes, sidebar and tabs.
+4. **See the wider picture.** Footer REMOTES summarizes health across configured remotes. WORK TIME sums observed working time across agents and machines; parallel agents add separately, and the total resets on app/mod reload.
+5. **Recognize the active workspace.** The same background and text colour link a workspace to its first tab and focused pane. Later tabs and unfocused panes retain independent colours.
+6. **Edit shared palettes.** Machines, groups and workspaces each have twelve editable background slots and one shared text colour.
+7. **Choose the view you need.** Spaces shows the hierarchy; Agents groups agents by status so you can find work that needs attention.
+
+The [mirror workflow](docs/mirroring.md) uses Herdr/Core's native terminal sharing; it is not a separate mirroring engine invented by this layout. See the [RECIPE](RECIPE.md) for controls and limits.
+
+## Tell your agent
+
+With Herdr already installed and started once, copy this instruction to your agent. If a nonempty `HERDR_APP_HOME` is set, replace `~/.config/herdr-app/AGENTS.md` with `AGENTS.md` inside that effective configuration directory.
+
+```text
+Read ~/.config/herdr-app/AGENTS.md, then add this layout: https://github.com/MircoBlitz/herdr-lcars-enhanced
+Read the RECIPE and package files first. Explain local program execution and native status reads before proceeding.
+Check every incoming layout/mod name; stop on collisions and never overwrite existing names. Preserve personal configuration, sessions and state.
+```
+
+Prefer to copy it yourself? Follow [Deploy to Herdr](#deploy-to-herdr). No installer package or npm step is needed.
+
 ## Deploy to Herdr
 
 The commands below are recommendations for copying the package to another instance, not an installer tested on every platform. Read the RECIPE and package files first. The mods run local programs for Git discovery, group creation and the legacy colour chooser; the footer reads machine status through native `hc machine ls --json`. The custom mods make no direct network requests and do not run Git remotely.
@@ -80,7 +110,7 @@ Right-click workspace, tab or pane labels to rename them. Groups are created and
 
 The top bar no longer shows workspace or machine labels on the right. After Changes and any platform window controls, a 28 × 28px Herdr PNG is centred in a same-background 56 × 28px endcap. Machine and group names, including Ungrouped, are uppercase for display only; the local machine label remains THIS COMPUTER. Selected agents use the same white 3px baseline and native marquee as workspaces.
 
-Pane headers are 32px high, with 28px internal fields, 16px titles and 15px information labels. They show only their own terminal or agent's data. The cwd displays a path suffix of at most 48 Unicode characters, including a leading ellipsis; the tooltip shows the full path. A known branch appears as `GIT:`. Agents show WORKING and WAITING simultaneously as independent, approximate observed totals in total minutes and seconds (`minutes:ss m`); idle/done retain them. Shell and mod panes show no agent times. Blocked pane caps pulse white, while sidebar and top-bar caps remain yellow; the working rainbow remains.
+Pane headers are 32px high, with 28px internal fields, 16px titles and 15px information labels. They show only their own terminal or agent's data. The cwd displays a path suffix of at most 48 Unicode characters, including a leading ellipsis; the tooltip shows the full path. A known branch appears as `GIT:`. Agents show WORKING and WAITING simultaneously as independent, approximate observed totals in total minutes and seconds (`minutes:ss m`); idle/done retain them. Shell and mod panes show no agent times. Blocked status caps pulse white throughout the panes, sidebar and top tabs; the working rainbow remains.
 
 Footer REMOTES covers all configured remotes, not just the active workspace, and is hidden when none exist. Native `hc machine ls --json` runs at most once every five seconds, with one request in flight; it does not change connections. Unknown states and errors are not presented as reconnects. Adjacent WORK TIME sums only observed working time across all agents and machines, in `hours:mm:ss h`. Parallel agents add separately; ended contributions remain. All counters are memory-only, reset on app/mod reload and reconstruct no history. Hidden views keep counting without redraw; small observation gaps are accepted. Tooltips explain these limits.
 
