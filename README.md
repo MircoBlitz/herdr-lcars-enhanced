@@ -4,9 +4,11 @@ LCARS Enhanced builds on Josef Kuepker's original LCARS interface for Herdr. Its
 
 LLM readers can use the [compact counterpart](docs/llm/README.md). The [documentation index](docs/README.md) links to the [RECIPE](RECIPE.md), which covers structure, controls and limits.
 
-![LCARS Enhanced](preview.png)
+## Main View
 
-Privacy-reviewed Spaces screenshot with fictional display labels and paths; live agents/statuses and the mirrored Docker terminal are real. See also the [Agents screenshot](docs/screenshots/agents.png). Both are full-window 4112 × 2580 PNGs. The [Palette image](docs/screenshots/palette.png) composites a real native English palette capture onto the existing anonymized Spaces screenshot; it is not a single full-window capture. No real records, IDs, state or actions were changed for the screenshots, and no screenshot/demo mode ships. `layouts/blitz-lcars.svg` remains the native layout-picker illustration.
+![LCARS Enhanced — Main View](docs/screenshots/main-view.png)
+
+Original main view (Spaces) with fictional display labels and paths for privacy; live agents/statuses and the mirrored Docker terminal are real. The same image remains at [`preview.png`](preview.png) for the Herdr gallery. See also the [Agents screenshot](docs/screenshots/agents.png). Both are full-window 4112 × 2580 PNGs. The [Palette image](docs/screenshots/palette.png) composites a real native English palette capture onto the existing anonymized Spaces screenshot; it is not a single full-window capture. No real records, IDs, state or actions were changed for the screenshots, and no screenshot/demo mode ships. `layouts/blitz-lcars.svg` remains the native layout-picker illustration.
 
 ## What makes it Enhanced?
 
