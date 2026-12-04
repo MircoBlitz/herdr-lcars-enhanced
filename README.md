@@ -14,7 +14,7 @@ The additions help you find work across machines, keep terminal context visible 
 
 ![Annotated LCARS Enhanced feature overview](docs/screenshots/enhanced-features.png)
 
-Explanatory overlay/composite on the anonymized Spaces screenshot, with a grey veil, highlighted native UI, English captions and arrows. The palette inset comes from the existing real native palette capture. This is not an untouched live screenshot or an animated PNG; any status examples are illustrative, not evidence that a blocked state was observed.
+Annotated Spaces screenshot with highlighted controls, captions and arrows. The status swatches are illustrative; this still image does not show pulse animations. The source workspace and its mirrored terminal are highlighted together.
 
 1. **Organize across machines.** Machines, groups and linked worktrees form a hierarchy you can fold and unfold to keep related work together.
 2. **Keep terminal context visible.** Each pane shows its current directory and, when known, its Git branch.
@@ -23,8 +23,9 @@ Explanatory overlay/composite on the anonymized Spaces screenshot, with a grey v
 5. **Recognize the active workspace.** The same background and text colour link a workspace to its first tab and focused pane. Later tabs and unfocused panes retain independent colours.
 6. **Edit shared palettes.** Machines, groups and workspaces each have twelve editable background slots and one shared text colour.
 7. **Choose the view you need.** Spaces shows the hierarchy; Agents groups agents by status so you can find work that needs attention.
+8. **Bring another workspace into view.** [Mirror an existing local or remote terminal](docs/mirroring.md) into your active local workspace. Both views share the same terminal, input and output. This uses native Herdr/Core functionality, not a separate LCARS mirroring engine.
 
-The [mirror workflow](docs/mirroring.md) uses Herdr/Core's native terminal sharing; it is not a separate mirroring engine invented by this layout. See the [RECIPE](RECIPE.md) for controls and limits.
+See the [RECIPE](RECIPE.md) for controls and limits.
 
 ## Tell your agent
 

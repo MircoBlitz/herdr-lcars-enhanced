@@ -10,14 +10,15 @@
 
 ## Enhanced overview
 
-- Human explanation: [What makes it Enhanced?](../../README.md#what-makes-it-enhanced); [annotated image](../screenshots/enhanced-features.png). Explanatory overlay/composite on anonymized Spaces screenshot; grey veil, highlighted native UI, English captions/arrows. Palette inset from existing real native capture. Not untouched live screenshot/animated PNG; status examples illustrative, no observed blocked-state claim.
+- Human explanation: [What makes it Enhanced?](../../README.md#what-makes-it-enhanced); [annotated image](../screenshots/enhanced-features.png). Eight callouts on anonymized Spaces screenshot; grey veil, highlighted native UI, English captions/arrows. Status swatches illustrative; still image, no pulse animation. Mirror source workspace + target pane highlighted together.
 - Machine/group/linked-worktree hierarchy; fold/unfold related work.
 - Pane context: cwd + optional known Git branch.
 - Pane WORKING/WAITING: approximate observed totals, not exact runtime; app/mod reload reset. Working rainbow; needs-attention white pulse throughout pane/sidebar/tab caps.
 - Footer REMOTES: global configured-remote health. WORK TIME: observed working sum across agents/machines; parallel additive; app/mod reload reset.
 - Colour link: workspace → FIRST tab + FOCUSED pane, background/text. Later tabs/unfocused panes independent.
 - Three editable palettes: machine/group/workspace, each twelve backgrounds + shared text colour.
-- Spaces hierarchy ↔ Agents status-grouped overview. Mirror = native Herdr/Core terminal sharing, not layout-owned engine.
+- Spaces hierarchy ↔ Agents status-grouped overview.
+- Mirror existing local/remote terminal → active LOCAL workspace; same terminal/input/output. Native Herdr/Core, not layout-owned engine; terminal-backed panes only. [Mirror guide](../mirroring.md).
 
 ## Tell your agent
 

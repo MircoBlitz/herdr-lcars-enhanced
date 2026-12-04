@@ -1,6 +1,6 @@
 # LCARS Enhanced — behavior and maintenance
 
-- Human source: [RECIPE](../../RECIPE.md). Annotated explanation: [What makes it Enhanced?](../../README.md#what-makes-it-enhanced); compact seven-concept summary + image limits: [Enhanced overview](README.md#enhanced-overview). Setup commands, agent instruction, dependencies, release limits: [entry](README.md).
+- Human source: [RECIPE](../../RECIPE.md). Annotated explanation: [What makes it Enhanced?](../../README.md#what-makes-it-enhanced); compact eight-concept summary + image limits: [Enhanced overview](README.md#enhanced-overview). Setup commands, agent instruction, dependencies, release limits: [entry](README.md).
 - Repository = source of truth; project → Herdr app config. No sessions/personal colour/group state bundled. Public screenshots: [Spaces](../../preview.png), [Agents](../screenshots/agents.png), full-window4112×2580 PNGs, lead privacy-reviewed. Fictional DISPLAY labels/paths; actual live agents/statuses + real mirrored Docker terminal. Additional [Palette image](../screenshots/palette.png): real native English palette capture composited onto existing anonymized Spaces screenshot; not single full-window capture. Spaces/Agents unchanged; no screenshot/demo mode shipped. Native `layouts/blitz-lcars.svg` remains layout-picker illustration.
 
 ## Structure and look
