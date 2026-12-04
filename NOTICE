@@ -1,0 +1,47 @@
+LCARS Enhanced
+
+Original LCARS foundation
+-------------------------
+Based on Josef Kuepker's LCARS layout for Herdr:
+https://github.com/jkuepker/herdr-layouts/tree/main/lcars
+Copyright (c) 2026 Josef Kuepker.
+The original MIT licence is retained in licenses/lcars-original-MIT.txt.
+LCARS Enhanced extends the layout with its current modular interface,
+workspace organization, palettes and telemetry. Its extensions are MIT-licensed;
+see LICENSE.
+
+Herdr-derived components
+-----------------------
+Herdr upstream: https://github.com/herdrdev/herdr-app
+Apache License 2.0: licenses/Herdr-Apache-2.0.txt.
+
+mods/installed-agents-menu is adapted from Herdr's shipped new-menu. Its
+cloned_from metadata records version 0.1.18. LCARS changes include restricting
+agent choices to installed agents and skipping asynchronous discovery during
+validation. The module retains a modification notice in main.js.
+
+The gpui-kit.d.ts and jsconfig.json files in the mod directories are generated
+API/editor companions supplied by Herdr/gpui-shell, not independent LCARS APIs.
+Their generated headers remain intact. Herdr regenerates them for its runtime.
+
+mods/blitz-lcars/herdr.png was copied from the installed Herdr app's
+frame/welcome/herdr.png. It identifies the host application; this notice does
+not assert separate trademark permission.
+
+Fonts and interface icons
+-------------------------
+Antonio: Copyright 2013 The Antonio Project Authors.
+The bundled font files retain the SIL Open Font License 1.1 at
+mods/blitz-lcars/fonts/OFL.txt.
+
+Interface icons from Lucide and Feather.
+The complete Lucide ISC and Feather MIT notices are retained in
+licenses/Lucide-ISC-Feather-MIT.txt. Runtime-supplied program icons remain
+provided by Herdr; this package does not bundle its entire icon collection.
+
+The cropped Pi mark in mods/blitz-lcars/pi-tight.svg comes from native
+icons/pi.svg. Its paths are unchanged; its viewBox was cropped for display.
+The interface-icon acknowledgement does not assign Lucide/Feather ownership
+to this mark or the Herdr logo. Pi, Herdr and other marks remain the marks of
+their respective owners. Software and icon licences do not automatically grant
+trademark rights. This package claims no official endorsement.

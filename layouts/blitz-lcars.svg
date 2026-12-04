@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2056 1290">
+  <title>Blitz LCARS layout preview — schematic, not a live terminal capture</title>
+  <rect width="2056" height="1290" fill="#000"/>
+  <path d="M34 10h292v28H56q-10 0-10 10v6H10V34q0-24 24-24" fill="#f96"/>
+  <rect x="330" y="10" width="106" height="28" rx="14" fill="#fc9"/>
+  <rect x="440" y="10" width="82" height="28" rx="14" fill="#c9c"/>
+  <rect x="526" y="10" width="36" height="28" rx="4" fill="#f96"/>
+  <path d="M566 10h1466a14 14 0 0 1 0 28H566z" fill="#99f"/>
+  <path d="M1896 10h46v28h-46zm50 0h66v28h-66z" fill="#9cf" stroke="#000" stroke-width="4"/>
+  <rect x="10" y="58" width="36" height="548" fill="#f96"/>
+  <rect x="10" y="610" width="36" height="548" fill="#c9c"/>
+  <rect x="10" y="1162" width="36" height="82" fill="#fc6"/>
+  <g fill="#f96"><rect x="66" y="94" width="248" height="22" rx="10"/></g>
+  <rect x="86" y="120" width="232" height="30" rx="5" fill="#fc9"/>
+  <rect x="66" y="154" width="248" height="22" rx="10" fill="#c9c"/>
+  <rect x="66" y="210" width="248" height="22" rx="10" fill="#99f"/>
+  <rect x="66" y="266" width="248" height="22" rx="10" fill="#fc6"/>
+  <rect x="62" y="682" width="256" height="28" rx="8" fill="#22222b"/>
+  <rect x="70" y="686" width="72" height="22" rx="10" fill="#fc6"/>
+  <g fill="#888899"><rect x="70" y="742" width="72" height="22" rx="10"/><rect x="70" y="772" width="72" height="22" rx="10"/></g>
+  <path d="M70 1170h252v30H70a15 15 0 0 1 0-30" fill="#9cf"/>
+  <path d="M70 1206h252v30H70a15 15 0 0 1 0-30" fill="#fc9"/>
+  <rect x="330" y="54" width="974" height="1190" rx="6" fill="#000" stroke="#f96"/>
+  <rect x="1312" y="54" width="734" height="1190" rx="6" fill="#000" stroke="#22222b"/>
+  <rect x="334" y="58" width="966" height="20" rx="8" fill="#f96"/>
+  <rect x="1316" y="58" width="726" height="20" rx="8" fill="#34343e"/>
+  <path d="M10 1254h316v26H34q-24 0-24-24" fill="#fc6"/>
+  <path d="M330 1254h102v26H330zm106 0h62v26h-62z" fill="#fc9"/>
+  <rect x="502" y="1254" width="132" height="26" fill="#c9c"/>
+  <rect x="638" y="1254" width="1202" height="26" fill="#99f"/>
+  <rect x="1844" y="1254" width="52" height="26" fill="#9cf"/>
+  <path d="M1900 1254h133a13 13 0 0 1 0 26h-133z" fill="#f96"/>
+</svg>

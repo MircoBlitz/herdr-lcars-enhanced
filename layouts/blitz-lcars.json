@@ -1,0 +1,218 @@
+{
+  "title": "LCARS Enhanced",
+  "id": "rc9975fa482ca901f94d682183bf7dfde",
+  "type": "row",
+  "children": [
+    {
+      "id": "blitz-root",
+      "type": "column",
+      "children": [
+        {
+          "id": "blitz-top",
+          "type": "block",
+          "content": {
+            "mod": "blitz-lcars"
+          },
+          "size": {
+            "px": 44
+          },
+          "window_drag": true
+        },
+        {
+          "id": "blitz-body",
+          "type": "row",
+          "children": [
+            {
+              "id": "blitz-sidebar",
+              "type": "block",
+              "content": {
+                "mod": "blitz-lcars-sidebar"
+              },
+              "size": {
+                "px": 300
+              }
+            },
+            {
+              "id": "blitz-workspace",
+              "type": "row",
+              "children": [
+                {
+                  "id": "blitz-terminals",
+                  "type": "block",
+                  "content": {
+                    "tab": "active",
+                    "pane": {
+                      "header": {
+                        "content": {
+                          "mod": "blitz-lcars-pane"
+                        },
+                        "reveal": "always",
+                        "height": 32,
+                        "position": "top"
+                      },
+                      "background": "#000000",
+                      "border": {
+                        "width": 1,
+                        "color": "#575963"
+                      },
+                      "focus": {
+                        "width": 1,
+                        "color": "#b63c00"
+                      },
+                      "radius": 6,
+                      "gap": 8,
+                      "lone": true
+                    }
+                  },
+                  "size": {
+                    "weight": 1
+                  }
+                },
+                {
+                  "id": "blitz-files",
+                  "type": "block",
+                  "content": {
+                    "mod": "files"
+                  },
+                  "size": {
+                    "px": 320
+                  },
+                  "min": 220,
+                  "hidden": true,
+                  "border": {
+                    "width": 1,
+                    "color": "#7884aa"
+                  },
+                  "radius": 6
+                },
+                {
+                  "id": "blitz-changes",
+                  "type": "block",
+                  "content": {
+                    "mod": "changes"
+                  },
+                  "size": {
+                    "px": 380
+                  },
+                  "min": 240,
+                  "hidden": true,
+                  "border": {
+                    "width": 1,
+                    "color": "#7884aa"
+                  },
+                  "radius": 6
+                }
+              ],
+              "size": {
+                "weight": 1
+              },
+              "gap": 8
+            }
+          ],
+          "size": {
+            "weight": 1
+          },
+          "gap": 4,
+          "resizable": false
+        },
+        {
+          "id": "blitz-footer-gap",
+          "type": "row",
+          "children": [
+            {
+              "id": "blitz-footer-join",
+              "type": "block",
+              "content": {
+                "mod": "blitz-lcars-footer",
+                "props": {
+                  "part": "settings-join"
+                }
+              },
+              "size": {
+                "px": 36
+              },
+              "background": "#006b80"
+            },
+            {
+              "id": "blitz-footer-clearance",
+              "type": "column",
+              "children": [],
+              "size": {
+                "weight": 1
+              }
+            }
+          ],
+          "size": {
+            "px": 10
+          },
+          "background": "#151722",
+          "gap": 0,
+          "resizable": false
+        },
+        {
+          "id": "blitz-footer",
+          "type": "block",
+          "content": {
+            "mod": "blitz-lcars-footer"
+          },
+          "size": {
+            "px": 26
+          }
+        }
+      ],
+      "background": "#151722",
+      "padding": 10,
+      "theme": "graphite",
+      "colors": {
+        "accent": "#b77a50",
+        "background": "#000000",
+        "blocked": "#c77c76",
+        "border": "#575963",
+        "canvas": "#000000",
+        "chrome": "#151722",
+        "done": "#7e9dae",
+        "idle": "#8b8d98",
+        "surface": "#111116",
+        "working": "#b29452"
+      },
+      "font": "JetBrains Mono",
+      "font_size": 14,
+      "font_weight": 400,
+      "terminal_line_height": 1,
+      "ui_font": "Geist",
+      "terminal_padding": [
+        12,
+        12
+      ],
+      "terminal_opacity": 1,
+      "resizable": false,
+      "titlebar": "none",
+      "traffic_lights": [
+        64,
+        20
+      ],
+      "preview": "layouts/blitz-lcars.svg"
+    }
+  ],
+  "theme": "graphite",
+  "font": "JetBrains Mono",
+  "ui_font": "Geist",
+  "colors": {
+    "background": "#000000",
+    "canvas": "#000000",
+    "chrome": "#151722",
+    "surface": "#151722",
+    "popover": "#151722",
+    "muted": "#eef2f8",
+    "dim": "#c7d0e0",
+    "raised": "#253049",
+    "hover": "#2b3952",
+    "selected": "#354b72",
+    "border": "#71829c",
+    "input": "#a1bce5"
+  },
+  "divider": {
+    "width": 1,
+    "color": "border"
+  }
+}

@@ -1,0 +1,14 @@
+# LCARS Enhanced — documentation
+
+LCARS Enhanced builds on Josef Kuepker's LCARS foundation with six mods for Herdr. This repository is the source for changes; the Herdr configuration is the deployment destination.
+
+LLM readers can use the [compact index](llm/README.md).
+
+- The [project README](../README.md) covers prerequisites, collision-free copy recommendations for Fish and Windows PowerShell, platform limits and release status.
+- The [RECIPE](../RECIPE.md) explains controls, palettes, pane and footer telemetry, structure, limits and verification. Palettes have passed local macOS acceptance; other-platform runtime behavior remains unverified. Files and Changes intentionally retain their framed native panels, with a read-only file viewer; bare panels are not backlog work.
+- [LCARS Mirror](mirroring.md) explains how to mirror an existing local or remote terminal into a new pane of the current local workspace. It uses Herdr/Core, not file deployment or backups. Shared output and source input were narrowly verified through the local mirror host using `printf`, shell `read`, Enter and a subsequent read confirming the source prompt. Observe mode, detach/reconnect and arbitrary workloads remain untested. The mirror remains open.
+- Privacy-reviewed full-window screenshots show [Spaces](../preview.png) and [Agents](screenshots/agents.png), each 4112 × 2580 and unchanged. Fictional display labels and paths protect privacy; agents/statuses and the mirrored Docker terminal are real. The additional [Palette image](screenshots/palette.png) composites a real native English palette capture onto the existing anonymized Spaces screenshot; it is not a single full-window capture.
+
+The extensions use [MIT](../LICENSE); third-party components retain their licences. [Credits and licences](../README.md#credits-and-licences) links to the original MIT foundation, Lucide ISC/Feather MIT notices, Antonio SIL OFL 1.1 and the complete [Herdr Apache-2.0 licence](../licenses/Herdr-Apache-2.0.txt). [NOTICE](../NOTICE) records the foundation, adapted native menu and changes, generated companions, Herdr PNG and Pi mark. The approved software-notice work is complete, without claiming exact provenance for every SVG or universal legal clearance. Internal names remain `blitz-lcars`. Marks remain their owners' marks; no endorsement is claimed. The user accepts the remaining icon risk.
+
+`layouts/blitz-lcars.svg` remains the native layout-picker illustration, separate from the screenshots. No real records, IDs, state or actions were changed for the screenshots; no screenshot/demo mode ships. The [repository](https://github.com/MircoBlitz/herdr-lcars-enhanced) packages the layout, required mods, RECIPE and real `preview.png` for the native `herdr-layout` topic. `.pi/` and `.pi-tmp/` are excluded from publication.

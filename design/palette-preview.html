@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>LCARS – Default palettes</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#151722;color:#eef2f8;font:16px system-ui,sans-serif;padding:30px;max-width:1280px;margin:auto}h1{font-size:26px;margin:0 0 8px}p{color:#bdc4d4;margin:0 0 24px}.palettes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}h2{font-size:20px;margin:0 0 6px}.ink{font:13px ui-monospace,monospace;color:#bdc4d4;margin-bottom:16px}.swatch{height:48px;margin:0 0 8px;border-radius:20px 5px 5px 20px;display:flex;align-items:center;justify-content:space-between;padding:0 16px;font-weight:600}.swatch code{font:600 15px ui-monospace,monospace}.slot{font-size:12px;opacity:.8;margin-right:8px}footer{margin-top:20px;color:#bdc4d4;font-size:13px}@media(max-width:700px){.palettes{grid-template-columns:1fr}}
+</style>
+<h1>LCARS · Three palettes, twelve colours each</h1><p>Coordinated default colours · HTML colour reference, not a Herdr dialog</p>
+<main class="palettes" id="palettes"></main>
+<footer>Each palette shares one text colour, shown on all twelve backgrounds.</footer>
+<script>
+const palettes=[
+ {name:'Machines · dark & rich',ink:'#FFFFFF',names:['Vermilion','Royal Blue','Emerald','Purple','Ochre','Petrol Blue','Ruby','Olive','Indigo','Copper','Graphite','Blackberry'],colors:['#B63C00','#254AA5','#176B49','#81339F','#886000','#006A82','#A51E3A','#596B14','#49388F','#8F4930','#495567','#8C325F']},
+ {name:'Groups · warm & bright',ink:'#FFFFFF',names:['Tangerine','Carmine','Coral','Moss Green','Raspberry','Amber','Terracotta','Aubergine','Orchid','Pistachio','Rose Gold','Copper Gold'],colors:['#FF8A35','#B62E4B','#F76D61','#52752D','#F075A9','#DFA52B','#CD8058','#704279','#D98AD9','#97BD67','#D99F95','#BE954D']},
+ {name:'Workspaces · cool & bold',ink:'#151722',names:['Cyan','Cornflower','Mint','Amethyst','Chartreuse','Fuchsia','Ice Blue','Turquoise','Lilac','Silver','Pink','Jade'],colors:['#22D3EE','#78A6FF','#55DFA5','#AE8CFA','#BAE34C','#E478E8','#ACDDF5','#36BDB5','#CFB5FA','#A7B3C5','#F47FBE','#7ACB80']}
+];
+for(const palette of palettes){
+ const column=document.createElement('section');
+ const heading=document.createElement('h2');heading.textContent=palette.name;column.append(heading);
+ const ink=document.createElement('div');ink.className='ink';ink.textContent='Text colour '+palette.ink;column.append(ink);
+ palette.colors.forEach((color,index)=>{
+  const row=document.createElement('div');row.className='swatch';row.style.background=color;row.style.color=palette.ink;
+  const label=document.createElement('span');const slot=document.createElement('span');slot.className='slot';slot.textContent=String(index+1).padStart(2,'0');label.append(slot, palette.names[index]);
+  const hex=document.createElement('code');hex.textContent=color;row.append(label,hex);column.append(row);
+ });
+ document.querySelector('#palettes').append(column);
+}
+</script></html>
